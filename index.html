@@ -224,4 +224,185 @@ body.tk .xr{display:none}
 <script>
 var KEY="expenses-v1",data=[],debts=[],dtype="g",expat=false,view="b",theme="",seen=false,rp="m",editId=null,bud={},trash=[],snt=0,pendDel=null,pt=0,rr=0,type="e",lang="bn",rate=0;
 var T={
-bn:{title:"আমার হিসাব",nh:"হোম",sure:"নিশ্চিত?",rsh:"সব ডেটা মুছুন",rsw:"এটা করলে সব আয়-ব্যয়, দেনা পাওনা, বাজেট ও মোছা তালিকা মুছে যাবে। আগে ব্যাকআপ নিয়ে রাখুন।",rsc:"নিশ্চিত? আবার চাপুন, সব মুছে যাবে",rsd:"সব ডেটা মুছে ফেলা হয়েছে।",dtl:"তারিখ",bkl:"পেছনে",hide:"ব্যালেন্স লুকান",show:"ব্যালেন্স দেখান",upd:"✓ আপডেট করুন",edt:"সম্পাদনা",dld:"মুছে ফেলা হয়েছে",rst:"ফিরিয়ে আনুন",tre:"সম্প্রতি কিছু মোছা হয়নি",trh:"সম্প্রতি মোছা",lat:"সর্বশেষ লেনদেন",bud:"মাসিক বাজেট",btp:"মোট মাসিক বাজেট",bw1:"বাজেটের ৮০% খরচ হয়ে গেছে, সাবধান।",bw2:"বাজেট শেষ!",sav:"এই মাসে সঞ্চয়",csvh:"ডেটা Export (CSV)",csvb:"CSV তৈরি করুন",bcp2:"কপি হয়েছে। Google Sheets বা Excel-এ পেস্ট করুন।",bs
+bn:{title:"আমার হিসাব",nh:"হোম",sure:"নিশ্চিত?",rsh:"সব ডেটা মুছুন",rsw:"এটা করলে সব আয়-ব্যয়, দেনা পাওনা, বাজেট ও মোছা তালিকা মুছে যাবে। আগে ব্যাকআপ নিয়ে রাখুন।",rsc:"নিশ্চিত? আবার চাপুন, সব মুছে যাবে",rsd:"সব ডেটা মুছে ফেলা হয়েছে।",dtl:"তারিখ",bkl:"পেছনে",hide:"ব্যালেন্স লুকান",show:"ব্যালেন্স দেখান",upd:"✓ আপডেট করুন",edt:"সম্পাদনা",dld:"মুছে ফেলা হয়েছে",rst:"ফিরিয়ে আনুন",tre:"সম্প্রতি কিছু মোছা হয়নি",trh:"সম্প্রতি মোছা",lat:"সর্বশেষ লেনদেন",bud:"মাসিক বাজেট",btp:"মোট মাসিক বাজেট",bw1:"বাজেটের ৮০% খরচ হয়ে গেছে, সাবধান।",bw2:"বাজেট শেষ!",sav:"এই মাসে সঞ্চয়",csvh:"ডেটা Export (CSV)",csvb:"CSV তৈরি করুন",bcp2:"কপি হয়েছে। Google Sheets বা Excel-এ পেস্ট করুন।",bsel2:"নিচের লেখা সিলেক্ট করে কপি করুন, তারপর Google Sheets বা Excel-এ পেস্ট করুন।",rw:"সপ্তাহ",rm:"মাস",ry:"বছর",trend:"আয়-ব্যয়ের ট্রেন্ড",vsl:"গত মাসের তুলনায়",obt:"আপনার আর্থিক জীবনের সেরা সঙ্গী",ob1:"সহজ ব্যবহার",ob2:"স্মার্ট রিপোর্ট",ob3:"ডেটা থাকে আপনার ফোনেই",obg:"চলুন শুরু করি →",abt:"অ্যাপ সম্পর্কে",nt:"লেনদেন",catl:"ক্যাটাগরি নির্বাচন করুন",sv:"✓ সংরক্ষণ করুন",dark:"ডার্ক মোড",srch:"অনুসন্ধান করুন…",all:"সব",tipl:"আজকের পরামর্শ:",tip1:"খরচ একটু কমান, সঞ্চয় বাড়ান।",tip2:"ভালো চলছে! এভাবেই সঞ্চয় বাড়ান।",wk:"গত ৭ দিনের সারাংশ",bk:"ব্যাকআপ ও রিস্টোর",bkh:"হিসাব ফোনেই থাকে, তাই মাঝে মাঝে ব্যাকআপ নিয়ে নিজের WhatsApp বা ইমেইলে পাঠিয়ে রাখুন। ফোন বদলালে বা ডেটা মুছে গেলে এখান থেকে ফিরিয়ে আনতে পারবেন।",bmk:"ব্যাকআপ তৈরি করুন",brs:"ফিরিয়ে আনুন",brc:"নিশ্চিত? আবার চাপুন (বর্তমান হিসাব বদলে যাবে)",bph:"এখানে ব্যাকআপের লেখা বসান",bcp:"কপি হয়েছে। এখন এটা WhatsApp বা ইমেইলে নিজেকে পাঠিয়ে রাখুন।",bsel:"নিচের লেখাটা সব সিলেক্ট করে কপি করুন, তারপর নিজেকে পাঠিয়ে রাখুন।",bok:"হিসাব ফিরে এসেছে।",bbad:"এই লেখা ব্যাকআপ নয়, ঠিকমতো পুরোটা বসান।",nd:"লেনা-পাওনা",nr:"রিপোর্ট",ns:"সেটিংস",about:"আপনার সব হিসাব শুধু এই ফোনের ব্রাউজারে থাকে। ব্রাউজারের ডেটা মুছলে হিসাবও মুছে যাবে।",expat:"প্রবাসী অপশন (রিয়াল ও টাকা আলাদা, দেশে পাঠানো)",minc:"মোট আয়",mexp:"মোট খরচ",mbal:"নোট ব্যালেন্স",dinc:"আজকের ইনকাম",dexp:"আজকের খরচ",remit:"এই মাসে দেশে পাঠানো",ratet:"টাকার রেট",taka:"টাকা",rateh:"আজকের রেট নিজে বসান। তাহলে অঙ্কের নিচে সব মিলিয়ে আনুমানিক টাকা দেখাবে। রেট রোজ বদলায়, তাই অ্যাপ নিজে ধরে নেয় না।",newe:"নতুন এন্ট্রি যোগ করুন",exp:"খরচ",inc:"ইনকাম",amt:"পরিমাণ",note:"নোট (ঐচ্ছিক)",add:"যোগ করুন",bycat:"খরচ: ক্যাটাগরি অনুযায়ী",bylist:"দিন অনুযায়ী তালিকা",noexp:"এই মাসে কোনো খরচ নেই",noent:"এই মাসে কোনো এন্ট্রি নেই",del:"মুছুন",debt:"দেনা পাওনা",dget:"আমি পাব",dgive:"আমি দেব",tg:"মোট পাব",tv:"মোট দেব",dname:"কার সাথে? (নাম)",dhelp:"কার কাছে টাকা পাবেন বা কাকে দেবেন, নাম লিখে রাখুন। শোধ হলে ✓ চাপুন, তখন বাকির হিসাব থেকে বাদ যাবে। ভুল হলে “আবার চালু” চাপলে ফিরে আসবে।",dnone:"কোনো দেনা পাওনা নেই",dundo:"আবার চালু",
+months:["জানুয়ারি","ফেব্রুয়ারি","মার্চ","এপ্রিল","মে","জুন","জুলাই","আগস্ট","সেপ্টেম্বর","অক্টোবর","নভেম্বর","ডিসেম্বর"]},
+en:{title:"My Hisab",nh:"Home",sure:"Sure?",rsh:"Delete all data",rsw:"This erases all income, expenses, debts, budgets and the recently deleted list. Make a backup first.",rsc:"Sure? Tap again to erase everything",rsd:"All data has been erased.",dtl:"Date",bkl:"Back",hide:"Hide balance",show:"Show balance",upd:"✓ Update",edt:"Edit",dld:"Deleted",rst:"Restore",tre:"Nothing deleted recently",trh:"Recently deleted",lat:"Latest transactions",bud:"Monthly budget",btp:"Total monthly budget",bw1:"80% of the budget is spent. Be careful.",bw2:"Budget used up!",sav:"Saved this month",csvh:"Export data (CSV)",csvb:"Create CSV",bcp2:"Copied. Paste it into Google Sheets or Excel.",bsel2:"Select and copy the text below, then paste it into Google Sheets or Excel.",rw:"Week",rm:"Month",ry:"Year",trend:"Income and spending trend",vsl:"vs last month",obt:"Your best companion for money",ob1:"Easy to use",ob2:"Smart reports",ob3:"Data stays on your phone",obg:"Get started →",abt:"About the app",nt:"History",catl:"Choose a category",sv:"✓ Save",dark:"Dark mode",srch:"Search…",all:"All",tipl:"Tip of the day:",tip1:"Cut spending a little and save more.",tip2:"Going well! Keep saving like this.",wk:"Last 7 days",bk:"Backup & restore",bkh:"Your records live only on this phone, so make a backup now and then and send it to yourself by WhatsApp or email. If you change phones or the data is cleared, restore it here.",bmk:"Create backup",brs:"Restore",brc:"Sure? Tap again (current records will be replaced)",bph:"Paste your backup text here",bcp:"Copied. Now send it to yourself by WhatsApp or email.",bsel:"Select all the text below, copy it, then send it to yourself.",bok:"Records restored.",bbad:"That text is not a backup. Paste the whole thing.",nd:"Debts",nr:"Reports",ns:"Settings",about:"Your data stays only in this phone's browser. Clearing browser data will erase it.",expat:"Expat options (Riyal & Taka separate, sent home)",minc:"Total income",mexp:"Total spent",mbal:"Net balance",dinc:"Income today",dexp:"Spent today",remit:"Sent home this month",ratet:"Taka rate",taka:"Taka",rateh:"Enter today's rate yourself. Then a combined approximate taka value shows under the amounts. Rates change daily, so the app does not guess.",newe:"Add new entry",exp:"Expense",inc:"Income",amt:"Amount",note:"Note (optional)",add:"Add",bycat:"Expenses by category",bylist:"List by day",noexp:"No expenses this month",noent:"No entries this month",del:"Delete",debt:"Debts",dget:"I will get",dgive:"I will give",tg:"Total to get",tv:"Total to give",dname:"Who? (name)",dhelp:"Write who owes you or whom you owe. Tap ✓ when it is settled and it leaves the pending total. Tap “Undo” to bring it back.",dnone:"No debts recorded",dundo:"Undo",
+months:["January","February","March","April","May","June","July","August","September","October","November","December"]}};
+var CN={food:["খাবার","Food"],bill:["বিল","Bills"],transport:["যাতায়াত","Transport"],mobile:["মোবাইল/ইন্টারনেট","Mobile/Internet"],remit:["দেশে পাঠানো","Sent home"],shop:["কেনাকাটা","Shopping"],health:["চিকিৎসা","Medical"],other:["অন্যান্য","Other"],salary:["বেতন","Salary"],biz:["ব্যবসা ইনকাম","Business income"],ot:["ওভারটাইম","Overtime"],bonus:["বোনাস","Bonus"],extra:["অতিরিক্ত কাজ","Extra work"],otherinc:["অন্যান্য ইনকাম","Other income"]};
+var IC={food:"🍽️",bill:"⚡",transport:"🚗",mobile:"📱",remit:"🏠",shop:"🛒",health:"❤️",other:"➕",salary:"💼",biz:"🏪",ot:"⏱️",bonus:"🎁",extra:"🛠️",otherinc:"➕"},PAL=["#6c8cff","#a6e22e","#19d36b","#ffc233","#ff6b6b","#c084fc","#22d3ee"],WD=[["রবি","সোম","মঙ্গল","বুধ","বৃহ","শুক্র","শনি"],["Sun","Mon","Tue","Wed","Thu","Fri","Sat"]],hflt="a",curItems=[];
+var CATS={e:["food","transport","mobile","bill","remit","shop","health","other"],i:["salary","biz","ot","bonus","extra","otherinc"]};
+var LEG={"খাবার":"food","যাতায়াত":"transport","মোবাইল/ইন্টারনেট":"mobile","দেশে টাকা পাঠানো":"remit","কেনাকাটা":"shop","চিকিৎসা":"health","অন্যান্য":"other","বেতন":"salary","ওভারটাইম":"ot","বোনাস":"bonus","অতিরিক্ত কাজ":"extra","অন্যান্য ইনকাম":"otherinc","বিল":"bill","ব্যবসা ইনকাম":"biz","দেশে পাঠানো":"remit"};
+try{var s=JSON.parse(localStorage.getItem(KEY)||"{}");data=s.items||[];lang=s.lang||"bn";rate=s.rate||0;debts=s.debts||[];expat=s.expat!==undefined?s.expat:!!s.items;theme=s.theme||"";seen=s.seen!==undefined?s.seen:!!s.items;bud=s.bud||{};trash=s.trash||[]}catch(e){}
+function mig(a){a.forEach(function(x){if(x&&LEG[x.c])x.c=LEG[x.c]})}
+mig(data);trash.forEach(function(r){if(r&&r.it&&LEG[r.it.c])r.it.c=LEG[r.it.c]});view=expat?"p":"b";
+function save(){try{localStorage.setItem(KEY,JSON.stringify({items:data,lang:lang,rate:rate,debts:debts,expat:expat,theme:theme,seen:seen,bud:bud,trash:trash}))}catch(e){}}
+var $=function(i){return document.getElementById(i)};
+function pad(n){return n<10?"0"+n:""+n}
+function loc(){return lang==="bn"?"bn-BD":"en-US"}
+function num(n,g){return n.toLocaleString(loc(),{maximumFractionDigits:2,useGrouping:g!==false})}
+function tx(k){return T[lang][k]}
+function RL(){return lang==="bn"?"রিয়াল":"Riyal"}
+function BL(){return lang==="bn"?"টাকা":"Taka"}
+function vu(x){return (x.u==="b")===(view==="b")}
+function cn(k){return CN[k]?CN[k][lang==="bn"?0:1]:k}
+function cs(u,a){return num(a)+" "+(u==="b"?BL():RL())}
+function inl(p,b){return view==="b"?num(b)+" "+BL():num(p)+" "+RL()}
+function mny(p,b,sg){var v=view==="b"?b:p;return '<span'+(sg&&v<0?' class="neg"':'')+'>'+num(v)+' '+(view==="b"?BL():RL())+'</span>'}
+function tkc(p,b){return expat&&view!=="b"&&rate>0?"≈ "+num(p*rate)+" "+BL():""}
+function esc(t){return String(t).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+function kind(x){return x.t==="i"?"i":"e"}
+function pr(arr,k){var p=0,b=0;arr.forEach(function(x){if(kind(x)===k){if(x.u==="b")b+=x.a;else p+=x.a}});return[p,b]}
+function ld(){var d=new Date();return d.getFullYear()+"-"+pad(d.getMonth()+1)+"-"+pad(d.getDate())}
+var today=ld(),sel=ld(),T0=new Date(),Y0=T0.getFullYear();
+function opts(sel,from,to,lab,val){var h="";for(var i=from;i<=to;i++)h+='<option value="'+i+'">'+lab(i)+'</option>';var v=sel.value;sel.innerHTML=h;sel.value=v||val}
+function buildSel(){
+  var ml=function(i){return tx("months")[i-1]},yl=function(i){return num(i,false)};
+  
+  buildDays();
+  curOpts();
+}
+function setPick(){var p=sel.split("-");$("dtxt").textContent="📅 "+num(+p[2],false)+" "+tx("months")[+p[1]-1]+" "+num(+p[0],false);$("dpick").value=sel;$("dtxt2").textContent=$("dtxt").textContent;$("dpick2").value=sel}
+function buildDays(){setPick()}
+function curOpts(){[].forEach.call(document.querySelectorAll(".cu"),function(e){var v=e.value||"p";e.innerHTML='<option value="p">'+RL()+'</option><option value="b">'+BL()+'</option>';e.value=v})}
+function setType(t){type=t;$("te").className="t"+(t==="e"?" on":"");$("ti").className="t"+(t==="i"?" on":"");
+  var v=$("cat").value;$("cat").innerHTML=CATS[t].filter(function(k){return k!=="remit"||(expat&&view!=="b")}).map(function(k){return '<option value="'+k+'">'+cn(k)+'</option>'}).join("");if(CATS[t].indexOf(v)>=0)$("cat").value=v;catGrid()}
+function applyLang(){
+  rc=0;rr=0;document.documentElement.lang=lang;document.body.className=(expat?"ex":"")+(view==="b"?" tk":"");$("exo").checked=expat;
+  document.title=tx("title");
+  [].forEach.call(document.querySelectorAll("[data-t]"),function(e){e.textContent=tx(e.getAttribute("data-t"))});
+  [].forEach.call(document.querySelectorAll("[data-p]"),function(e){e.placeholder=tx(e.getAttribute("data-p"));e.setAttribute("aria-label",e.placeholder)});
+  $("dpick").setAttribute("aria-label",tx("dtl"));$("dpick2").setAttribute("aria-label",tx("dtl"));$("fab").setAttribute("aria-label",tx("newe"));$("back").setAttribute("aria-label",tx("bkl"));$("eye").setAttribute("aria-label",tx($("eye").parentNode.classList.contains("hid")?"show":"hide"));
+  $("lb").className="l"+(lang==="bn"?" on":"");$("le").className="l"+(lang==="en"?" on":"");
+  $("r1").textContent=num(1,false)+" "+RL()+" =";$("c1").textContent=RL();$("c2").textContent=BL();$("c1").className="chip"+(view==="p"?" on":"");$("c2").className="chip"+(view==="b"?" on":"");
+  buildSel();setType(type);render();
+}
+function viewMonth(){return sel.slice(0,7)}
+function dlabel(d){var p=d.split("-");return num(+p[2],false)+" "+tx("months")[+p[1]-1]+" "+num(+p[0],false)}
+function put(id,v,sg){$(id).innerHTML=mny(v[0],v[1],sg);var x=$("x_"+id);if(x)x.textContent=tkc(v[0],v[1])}
+function render(){
+  today=ld();var m=viewMonth();$("cus").textContent=view==="b"?"৳":RL();
+  var items=data.filter(function(x){return x.d.slice(0,7)===m&&vu(x)}).sort(function(a,b){return b.d.localeCompare(a.d)||b.id-a.id});
+  var vi=view==="b"?1:0,I=pr(items,"i"),E=pr(items,"e"),B=[I[0]-E[0],I[1]-E[1]];
+  var td=data.filter(function(x){return x.d===today&&vu(x)});
+  var R=pr(items.filter(function(x){return x.c==="remit"}),"e");
+  put("minc",I);put("dinc",pr(td,"i"));put("dexp",pr(td,"e"));put("mexp",E);put("mbal",B,true);put("rem",R);
+  var by={};items.forEach(function(x){if(kind(x)==="e"){var r=by[x.c]||(by[x.c]=[0,0]);r[x.u==="b"?1:0]+=x.a}});
+  var keys=Object.keys(by).sort(function(a,b){return by[b][0]-by[a][0]||by[b][1]-by[a][1]});
+  renderReport();renderBud(items);latest();rtrash();extras(I,E,vi);renderHist(items);
+  
+  renderDebts();
+}
+function setD(t){dtype=t;$("dg").className="t"+(t==="g"?" on":"");$("dv").className="t"+(t==="v"?" on":"")}
+function dsum(k){var p=0,b=0;debts.forEach(function(x){if(!x.s&&x.k===k&&vu(x)){if(x.u==="b")b+=x.a;else p+=x.a}});return[p,b]}
+function renderDebts(){
+  var g=dsum("g"),v=dsum("v");put("dsg",g);put("dsv",v);
+  var all=debts.filter(vu).sort(function(a,b){return(a.s||0)-(b.s||0)||b.id-a.id});
+  $("dlist").innerHTML=all.length?all.map(function(x){var g=x.k==="g";
+    return '<div class="item'+(x.s?' done':'')+'"><div>'+esc(x.p)+(x.n?' — '+esc(x.n):'')+'<div class="mu">'+(g?tx("dget"):tx("dgive"))+' · '+dlabel(x.d)+'</div></div><div><span class="amt '+(g?'inc':'neg')+'">'+cs(x.u,x.a)+'</span><button class="s" data-s="'+x.id+'">'+(x.s?tx("dundo"):'✓')+'</button><button class="x" data-x="'+x.id+'" aria-label="'+tx("del")+'">'+(pendDel===String(x.id)?tx("sure"):"✕")+'</button></div></div>'}).join(""):'<div class="mu">'+tx("dnone")+'</div>';
+}
+$("dg").onclick=function(){setD("g")};
+$("dv").onclick=function(){setD("v")};
+$("dadd").onclick=function(){
+  var p=$("dname").value.trim(),a=parseFloat($("damt").value);
+  if(!p){$("dname").focus();return}
+  if(!(a>0)){$("damt").focus();return}
+  debts.push({id:Date.now(),k:dtype,p:p,a:a,n:$("dnote").value.trim(),d:ld(),s:0,u:view});
+  $("dname").value="";$("damt").value="";$("dnote").value="";save();renderDebts();
+};
+$("dlist").onclick=function(e){var t=e.target,s=t.getAttribute("data-s"),x=t.getAttribute("data-x");
+  if(s){debts.forEach(function(d){if(String(d.id)===s)d.s=d.s?0:1})}
+  else if(x){if(askDel(x))return;var dit=debts.filter(function(d){return String(d.id)===x})[0];debts=debts.filter(function(d){return String(d.id)!==x});if(dit)del("d",dit)}
+  else return;
+  save();renderDebts()};
+$("exo").onchange=function(){expat=this.checked;view=expat?"p":"b";save();applyLang()};
+$("c1").onclick=function(){view="p";applyLang()};
+$("c2").onclick=function(){view="b";applyLang()};
+$("te").onclick=function(){setType("e")};
+$("ti").onclick=function(){setType("i")};
+$("lb").onclick=function(){lang="bn";save();applyLang()};
+$("le").onclick=function(){lang="en";save();applyLang()};
+$("add").onclick=function(){
+  var a=parseFloat($("amt").value);
+  if(!(a>0)){$("amt").focus();return}
+  var y=+sel.slice(0,4),mo=+sel.slice(5,7),dd=+sel.slice(8,10);
+  var d=y+"-"+pad(mo)+"-"+pad(dd);
+  if(editId){data.forEach(function(x){if(x.id===editId){x.t=type;x.a=a;x.c=$("cat").value||(type==="i"?"otherinc":"other");x.n=$("note").value.trim();x.d=d}});editId=null;$("add").textContent=tx("sv")}else data.push({id:Date.now(),t:type,a:a,c:$("cat").value||(type==="i"?"otherinc":"other"),n:$("note").value.trim(),d:d,u:view});
+  $("amt").value="";$("note").value="";save();render();goTab("h");
+};
+$("list").onclick=function(e){var t=e.target,id=t.getAttribute("data-id"),ed=t.getAttribute("data-e");if(ed)return editItem(ed);if(!id)return;if(askDel(id))return;var it=data.filter(function(x){return String(x.id)===id})[0];data=data.filter(function(x){return String(x.id)!==id});if(it)del("t",it);save();render()};
+$("dpick").onchange=function(){if(this.value){sel=this.value;setPick();render()}};
+$("dpick2").onchange=$("dpick").onchange;
+$("rate").oninput=function(){rate=parseFloat(this.value)||0;save();render()};
+$("rate").value=rate||"";
+var rc=0;
+$("bmk").onclick=function(){var t=JSON.stringify({v:1,items:data,debts:debts,rate:rate,expat:expat,bud:bud});$("btx").value=t;$("btx").select();var ok=function(){$("bst").textContent=tx("bcp")},no=function(){$("bst").textContent=tx("bsel")};try{navigator.clipboard.writeText(t).then(ok,no)}catch(e){no()}};
+$("brs").onclick=function(){var b=$("brs");if(!rc){rc=1;b.textContent=tx("brc");return}rc=0;b.textContent=tx("brs");try{var o=JSON.parse($("btx").value.trim());if(!o||!Array.isArray(o.items))throw 0;data=o.items.filter(function(x){return x&&typeof x.d==="string"&&typeof x.a==="number"});mig(data);debts=(Array.isArray(o.debts)?o.debts:[]).filter(function(x){return x&&typeof x.a==="number"});rate=+o.rate||0;expat=!!o.expat;bud=o.bud||{};view=expat?"p":"b";$("rate").value=rate||"";save();$("bst").textContent=tx("bok");applyLang()}catch(e){$("bst").textContent=tx("bbad")}};
+function goTab(t){document.body.setAttribute("data-tab",t);[].forEach.call(document.querySelectorAll("nav button"),function(x){x.className=x.getAttribute("data-n")===t?"on":""});window.scrollTo(0,0)}
+[].forEach.call(document.querySelectorAll("nav button"),function(b){b.onclick=function(){goTab(b.getAttribute("data-n"))}});
+$("fab").onclick=function(){resetEdit();goTab("a")};$("back").onclick=function(){resetEdit();goTab("h")};
+function catGrid(){var v=$("cat").value;$("cg").innerHTML=CATS[type].filter(function(k){return k!=="remit"||(expat&&view!=="b")}).map(function(k){return '<button class="cb'+(k===v?' on':'')+'" data-k="'+k+'"><span>'+IC[k]+'</span>'+esc(cn(k))+'</button>'}).join("")}
+$("cg").onclick=function(e){var b=e.target.closest("button");if(!b)return;$("cat").value=b.getAttribute("data-k");catGrid()};
+function renderHist(items){curItems=items;var q=($("hq").value||"").trim().toLowerCase();var r=items.filter(function(x){return(hflt==="a"||kind(x)===hflt)&&(!q||(cn(x.c)+" "+(x.n||"")).toLowerCase().indexOf(q)>=0)});$("list").innerHTML=r.length?r.map(function(x){var i=kind(x)==="i";return '<div class="item"><div class="ci '+(i?'g':'r')+'">'+(i?"⬆️":(IC[x.c]||"💰"))+'</div><div class="gr"><b>'+esc(cn(x.c))+'</b><div class="mu">'+(x.n?esc(x.n)+' · ':'')+dlabel(x.d)+'</div></div><div><span class="amt '+(i?'inc':'neg')+'">'+(i?'+':'−')+cs(x.u,x.a)+'</span><button class="s" data-e="'+x.id+'" aria-label="'+tx("edt")+'">✏️</button><button class="x" data-id="'+x.id+'" aria-label="'+tx("del")+'">'+(pendDel===String(x.id)?tx("sure"):"✕")+'</button></div></div>'}).join(""):'<div class="mu">'+tx("noent")+'</div>'}
+$("hq").oninput=function(){renderHist(curItems)};
+[].forEach.call(document.querySelectorAll("#hf button"),function(b){b.onclick=function(){hflt=b.getAttribute("data-f");[].forEach.call(document.querySelectorAll("#hf button"),function(x){x.className=x===b?"t on":"t"});renderHist(curItems)}});
+function renderDonut(by,keys,E,vi){var tot=E[vi];if(!keys.length||!tot){$("cats").innerHTML='<div class="mu">'+tx("noexp")+'</div>';return}var a=0,g=[],l="";keys.forEach(function(k,i){var v=by[k][vi];if(!v)return;var p=v/tot*100,c=PAL[i%PAL.length];g.push(c+" "+a+"% "+(a+p)+"%");a+=p;l+='<div class="lg"><i style="background:'+c+'"></i><span>'+esc(cn(k))+'</span><b>'+num(Math.round(p))+'%</b></div>'});$("cats").innerHTML='<div class="dn"><div class="ring" style="background:conic-gradient('+g.join(",")+')"><div class="hole"><span class="mu">'+tx("mexp")+'</span><b>'+num(tot)+'</b></div></div><div class="leg">'+l+'</div></div>'}
+function extras(I,E,vi){var d=new Date(),vals=[],ds=[],mx=1,h="";for(var i=6;i>=0;i--){var t=new Date(d.getFullYear(),d.getMonth(),d.getDate()-i),k=t.getFullYear()+"-"+pad(t.getMonth()+1)+"-"+pad(t.getDate()),v=0;data.forEach(function(x){if(x.d===k&&kind(x)==="e"&&vu(x))v+=x.a});vals.push(v);ds.push(t.getDay());if(v>mx)mx=v}
+vals.forEach(function(v,i){h+='<div class="wc"><div class="wbw"><div class="wb" style="height:'+Math.round(v/mx*100)+'%"></div></div><span>'+WD[lang==="bn"?0:1][ds[i]]+'</span></div>'});$("wk").innerHTML=h;$("tip").textContent=tx(E[vi]>I[vi]?"tip1":"tip2");chg(I,E,vi)}
+function applyTheme(){if(theme)document.documentElement.setAttribute("data-theme",theme);$("dko").checked=theme?theme==="dark":matchMedia("(prefers-color-scheme: dark)").matches}
+$("dko").onchange=function(){theme=this.checked?"dark":"light";applyTheme();save()};
+$("eye").onclick=function(){var h=this.parentNode.classList.toggle("hid");this.setAttribute("aria-label",tx(h?"show":"hide"))};
+function resetEdit(){if(editId){editId=null;$("amt").value="";$("note").value="";$("add").textContent=tx("sv")}}
+function editItem(id){var x=data.filter(function(d){return String(d.id)===id})[0];if(!x)return;editId=x.id;setType(kind(x));$("cat").value=x.c;catGrid();$("amt").value=x.a;$("note").value=x.n||"";sel=x.d;setPick();$("add").textContent=tx("upd");goTab("a")}
+function del(k,it){trash.unshift({k:k,it:it});trash=trash.slice(0,50);save();$("un").style.display="flex";clearTimeout(snt);snt=setTimeout(hideSn,8000)}
+function hideSn(){$("un").style.display="none"}
+function restore(i){var r=trash.splice(i,1)[0];if(!r)return;(r.k==="t"?data:debts).push(r.it);save();hideSn();render()}
+function rtrash(){$("trl").innerHTML=trash.length?trash.map(function(r,i){var it=r.it;return '<div class="item"><div class="gr"><b>'+esc(r.k==="t"?cn(it.c):it.p)+'</b><div class="mu">'+dlabel(it.d)+'</div></div><span class="amt">'+cs(it.u,it.a)+'</span><button class="s" data-r="'+i+'">'+tx("rst")+'</button></div>'}).join(""):'<div class="mu">'+tx("tre")+'</div>'}
+$("trl").onclick=function(e){var i=e.target.getAttribute("data-r");if(i!==null)restore(+i)};
+$("unb").onclick=function(){restore(0)};
+function askDel(id){if(pendDel===id){pendDel=null;clearTimeout(pt);return false}pendDel=id;clearTimeout(pt);pt=setTimeout(function(){pendDel=null;render()},3000);render();return true}
+$("rsb").onclick=function(){if(!rr){rr=1;this.textContent=tx("rsc");return}rr=0;this.textContent=tx("rsh");data=[];debts=[];bud={};trash=[];editId=null;save();$("rss").textContent=tx("rsd");render()};
+function rowH(x){var i=kind(x)==="i";return '<div class="item"><div class="ci '+(i?'g':'r')+'">'+(i?"⬆️":(IC[x.c]||"💰"))+'</div><div class="gr"><b>'+esc(cn(x.c))+'</b><div class="mu">'+(x.n?esc(x.n)+' · ':'')+dlabel(x.d)+'</div></div><span class="amt '+(i?'inc':'neg')+'">'+(i?'+':'−')+cs(x.u,x.a)+'</span></div>'}
+function latest(){var r=data.filter(vu).sort(function(a,b){return b.d.localeCompare(a.d)||b.id-a.id}).slice(0,5);$("lt").innerHTML=r.length?r.map(rowH).join(""):'<div class="mu">'+tx("noent")+'</div>'}
+function getB(){return bud[view]||(bud[view]={all:0,c:{}})}
+function renderBud(items){var b=getB(),sp={},tot=0,inc=0,u=view==="b"?BL():RL(),W=[];
+items.forEach(function(x){if(kind(x)==="e"){sp[x.c]=(sp[x.c]||0)+x.a;tot+=x.a}else inc+=x.a});
+var bar=function(s,l){var q=l>0?s/l:0;return '<div class="bar"><i style="width:'+Math.min(q*100,100)+'%;background:'+(q>=1?"var(--rd)":q>=.8?"#ffc233":"var(--ac)")+'"></i></div>'};
+if(document.activeElement!==$("bt"))$("bt").value=b.all||"";
+var h='<div class="mu">'+tx("sav")+': <b class="'+(inc-tot<0?'neg':'inc')+'">'+num(inc-tot)+' '+u+'</b></div>';
+if(b.all>0){h+='<div style="margin-top:8px">'+num(tot)+' / '+num(b.all)+' '+u+bar(tot,b.all)+'</div>';if(tot>=b.all)W.push(tx("bw2"));else if(tot>=b.all*.8)W.push(tx("bw1"))}
+h+='<div style="margin-top:10px">';
+CATS.e.forEach(function(k){if(k==="remit"&&!(expat&&view!=="b"))return;var l=(b.c||{})[k]||0,s=sp[k]||0;if(l>0&&s>=l)W.push(cn(k)+": "+tx("bw2"));
+h+='<div class="row"><span class="ci r">'+IC[k]+'</span><div class="gr"><b>'+esc(cn(k))+'</b><div class="mu">'+num(s)+(l?' / '+num(l):'')+'</div>'+(l?bar(s,l):'')+'</div><input type="number" inputmode="decimal" data-bc="'+k+'" value="'+(l||"")+'" style="max-width:90px"></div>'});
+$("bl").innerHTML=h+'</div>';
+$("bw").style.display=W.length?"block":"none";$("bw").textContent="⚠️ "+W.join(" · ")}
+$("bt").oninput=function(){getB().all=+this.value||0;save()};
+$("bl").oninput=function(e){var k=e.target.getAttribute("data-bc");if(!k)return;var b=getB();b.c=b.c||{};b.c[k]=+e.target.value||0;save()};
+$("bt").onchange=function(){getB().all=+this.value||0;save();render()};
+$("bl").onchange=function(e){var k=e.target.getAttribute("data-bc");if(!k)return;var b=getB();b.c=b.c||{};b.c[k]=+e.target.value||0;save();render()};
+$("cbt").onclick=function(){var q=function(t){return '"'+String(t==null?"":t).replace(/"/g,'""')+'"'},L=["date,type,category,amount,currency,note"];data.slice().sort(function(a,b){return a.d.localeCompare(b.d)}).forEach(function(x){L.push([x.d,kind(x)==="i"?"income":"expense",q(cn(x.c)),x.a,x.u==="b"?"BDT":"QAR",q(x.n)].join(","))});var t=L.join("\n");$("ctx").value=t;$("ctx").select();try{navigator.clipboard.writeText(t).then(function(){$("cst").textContent=tx("bcp2")},function(){$("cst").textContent=tx("bsel2")})}catch(e){$("cst").textContent=tx("bsel2")}};
+$("abt").onclick=openAbout;$("abx").onclick=function(){$("ab").style.display="none"};
+var AB={bn:[["আমার হিসাব (My Account)","সংস্করণ ১.০ · সহজ ও নিরাপদ ব্যক্তিগত আয়-ব্যয়ের হিসাবের অ্যাপ।"],["কী কী করা যায়","• আয় ও খরচ লিখে রাখা, ক্যাটাগরি অনুযায়ী","• দেনা পাওনার হিসাব","• মাসিক ও ক্যাটাগরি বাজেট, সতর্কবার্তাসহ","• সাপ্তাহিক, মাসিক ও বার্ষিক রিপোর্ট","• প্রবাসীদের জন্য রিয়াল ও টাকা আলাদা হিসাব","• ডার্ক মোড, বাংলা ও English"],["আপনার ডেটা","সব হিসাব শুধু আপনার ফোনে থাকে। কোনো সার্ভারে পাঠানো হয় না, আর কোনো ব্যক্তিগত তথ্যও নেওয়া হয় না। ইন্টারনেট ছাড়াও অ্যাপ চলে।"],["কয়েকটা দরকারি কথা","• ডেটা শুধু ফোনে থাকে, তাই মাঝে মাঝে ব্যাকআপ নিয়ে নিজের WhatsApp বা ইমেইলে রাখুন।","• ভুলে কিছু মুছে ফেললে সেটিংসের “সম্প্রতি মোছা” থেকে ফিরিয়ে আনুন।","• টাকার রেট আপনি নিজে বসান, তাই আনুমানিক টাকার অঙ্ক সেই রেটের ওপর নির্ভর করে।"]],en:[["My Account (আমার হিসাব)","Version 1.0 · A simple and private personal income and expense tracker."],["What you can do","• Record income and expenses by category","• Track debts you owe or are owed","• Set monthly and category budgets with warnings","• Weekly, monthly and yearly reports","• Riyal and Taka kept separate for expats","• Dark mode, Bangla and English"],["Your data","All records stay on your phone only. Nothing is sent to a server and no personal information is collected. The app works without internet."],["A few useful notes","• Records live only on this phone, so back up now and then and keep a copy in your WhatsApp or email.","• If you delete something by mistake, restore it from Recently deleted in Settings.","• The taka rate is entered by you, so approximate taka amounts depend on that rate."]]};
+function openAbout(){$("abb").innerHTML=AB[lang].map(function(c){return '<div class="card"><h2>'+esc(c[0])+'</h2>'+c.slice(1).map(function(l){return '<div style="margin:6px 0">'+esc(l)+'</div>'}).join("")+'</div>'}).join("");$("ab").style.display="block"}
+$("obb").onclick=function(){seen=true;save();$("ob").style.display="none"};
+[].forEach.call(document.querySelectorAll("#rf button"),function(b){b.onclick=function(){rp=b.getAttribute("data-q");[].forEach.call(document.querySelectorAll("#rf button"),function(x){x.className=x===b?"t on":"t"});renderReport()}});
+function chg(I,E,vi){var p=sel.split("-").map(Number),pk=new Date(p[0],p[1]-2,1),k=pk.getFullYear()+"-"+pad(pk.getMonth()+1),pv=data.filter(function(x){return vu(x)&&x.d.slice(0,7)===k}),a=pr(pv,"i"),b=pr(pv,"e"),pb=a[vi]-b[vi],cb=I[vi]-E[vi];if(!(a[vi]||b[vi])||pb===0){$("chg").textContent="";return}var q=Math.round((cb-pb)/Math.abs(pb)*100);$("chg").textContent=(q>=0?"↑ +":"↓ ")+num(q)+"% "+tx("vsl")}
+function repData(){var p=sel.split("-").map(Number),y=p[0],m=p[1],d=p[2],it=data.filter(vu),B=[];
+function key(t){return t.getFullYear()+"-"+pad(t.getMonth()+1)+"-"+pad(t.getDate())}
+if(rp==="w"){for(var i=6;i>=0;i--){var t=new Date(y,m-1,d-i);B.push({l:WD[lang==="bn"?0:1][t.getDay()],a:key(t),b:key(t)})}}
+else if(rp==="m"){var n=new Date(y,m,0).getDate(),pm=y+"-"+pad(m)+"-";[[1,7],[8,14],[15,21],[22,n]].forEach(function(r){B.push({l:num(r[0],false)+"-"+num(r[1],false),a:pm+pad(r[0]),b:pm+pad(r[1])})})}
+else{for(var k=1;k<=12;k++)B.push({l:num(k,false),a:y+"-"+pad(k)+"-01",b:y+"-"+pad(k)+"-31"})}
+B.forEach(function(r){r.i=0;r.e=0;it.forEach(function(x){if(x.d>=r.a&&x.d<=r.b){if(kind(x)==="i")r.i+=x.a;else r.e+=x.a}})});
+var lo=B[0].a,hi=B[B.length-1].b;
+return{B:B,vi:view==="b"?1:0,ex:it.filter(function(x){return kind(x)==="e"&&x.d>=lo&&x.d<=hi})}}
+function renderReport(){var R=repData(),vi=R.vi,by={},tot=[0,0];R.ex.forEach(function(x){var u=x.u==="b"?1:0,r=by[x.c]||(by[x.c]=[0,0]);r[u]+=x.a;tot[u]+=x.a});
+var keys=Object.keys(by).sort(function(a,b){return by[b][vi]-by[a][vi]});renderDonut(by,keys,tot,vi);
+var mx=1,W=300,H=110,n=R.B.length;R.B.forEach(function(r){mx=Math.max(mx,r.i,r.e)});
+var sx=function(i){return 20+i*(W-40)/Math.max(n-1,1)},sy=function(v){return H-10-v/mx*(H-30)};
+var pl=function(k){return R.B.map(function(r,i){return sx(i)+","+sy(r[k])}).join(" ")};
+var dt=function(k,c){return R.B.map(function(r,i){return '<circle cx="'+sx(i)+'" cy="'+sy(r[k])+'" r="3" fill="'+c+'"/>'}).join("")};
+var lb=R.B.map(function(r,i){return '<text x="'+sx(i)+'" y="'+(H+8)+'" text-anchor="middle" font-size="9" fill="currentColor" opacity=".6">'+esc(r.l)+'</text>'}).join("");
+$("trd").innerHTML='<svg viewBox="0 0 '+W+' '+(H+14)+'" width="100%"><polyline points="'+pl("i")+'" fill="none" stroke="#19d36b" stroke-width="2"/><polyline points="'+pl("e")+'" fill="none" stroke="#ff5a5f" stroke-width="2"/>'+dt("i","#19d36b")+dt("e","#ff5a5f")+lb+'</svg><div class="mu" style="margin-top:6px"><span class="inc">● '+tx("inc")+'</span> &nbsp; <span class="neg">● '+tx("exp")+'</span></div>'}
+applyTheme();
+setTimeout(function(){$("sp").style.opacity=0;setTimeout(function(){$("sp").style.display="none";if(!seen)$("ob").style.display="flex"},400)},1100);
+applyLang();
+if("serviceWorker" in navigator){window.addEventListener("load",function(){navigator.serviceWorker.register
