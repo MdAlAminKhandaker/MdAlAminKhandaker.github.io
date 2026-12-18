@@ -405,4 +405,7 @@ $("trd").innerHTML='<svg viewBox="0 0 '+W+' '+(H+14)+'" width="100%"><polyline p
 applyTheme();
 setTimeout(function(){$("sp").style.opacity=0;setTimeout(function(){$("sp").style.display="none";if(!seen)$("ob").style.display="flex"},400)},1100);
 applyLang();
-if("serviceWorker" in navigator){window.addEventListener("load",function(){navigator.serviceWorker.register
+if("serviceWorker" in navigator){window.addEventListener("load",function(){navigator.serviceWorker.register("sw.js").catch(function(){})})}
+</script>
+</body>
+</html>
