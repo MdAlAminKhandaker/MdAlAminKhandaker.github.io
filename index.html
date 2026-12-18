@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>আমার হিসাব</title>
+  <meta name="theme-color" content="#050d09" />
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="icon" type="image/png" href="./icon-192.png" />
+  <style>
+    :root {
+      --bg: #050d09;
+      --card: #0e1b14;
+      --border: #1e3528;
+      --text: #eef6f1;
+      --muted: #93b0a0;
+      --accent: #22c55e;
+      --danger: #ef4444;
+    }
+    * { box-sizing: border-box; font-family: system-ui, -apple-system, sans-serif; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      padding: 16px;
+    }
+    .app { max-width: 520px; margin: 0 auto; }
+    h1 { margin: 0 0 4px; font-size: 24px; }
+    .sub { color: var(--muted); font-size: 13px; margin-bottom: 16px; }
+    .summary {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+      margin-bottom: 16px;
+    }
+    .box {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px;
+    }
+    .box small { color: var(--muted); display: block; font-size: 12px; }
+    .box strong { font-size: 16px; margin-top: 4px; display: block; }
+    .in { color: var(--accent); }
+    .out { color: var(--danger); }
+    form {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px;
+      display: grid;
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+    input, select, button {
+      width: 100%;
+      padding: 11px 12px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: #07120c;
+      color: var(--text);
+      font-size: 15px;
+    }
+    button.primary {
+      background: var(--accent);
+      color: #041108;
+      font-weight: 700;
+      border: none;
+      cursor: pointer;
+    }
+    .list { display: grid; gap: 8px; }
+    .item {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+    }
+    .item small { color: var(--muted); display: block; font-size: 12px; }
+    .del {
+      background: transparent;
+      color: var(--muted);
+      border: 1px solid var(--border);
+      width: auto;
+      padding: 6px 10px;
+      font-size: 12px;
+      cursor: pointer;
+    }
+    footer {
+      margin-top: 20px;
+      text-align: center;
+      font-size: 13px;
+    }
+    footer a { color: var(--accent); text-decoration: none; }
+  </style>
+</head>
+<body>
+  <div class="app">
+    <h1>আমার হিসাব</h1>
+    <div class="sub">সহজ ব্যক্তিগত আয়-ব্যয়ের হিসাব</div>
+
+    <div class="summary">
+      <div class="box"><small>আয়</small><strong class="in" id="totalIn">0</strong></div>
+      <div class="box"><small>ব্যয়</small><strong class="out" id="totalOut">0</strong></div>
+      <div class="box"><small>ব্যালেন্স</small><strong id="balance">0</strong></div>
+    </div>
+
+    <form id="txForm">
+      <input type="text" id="note" placeholder="বিবরণ (যেমন: বাজার, বেতন)" required />
+      <input type="number" id="amount" placeholder="টাকার পরিমাণ" step="any" required />
+      <select id="type">
+        <option value="in">আয় (+)</option>
+        <option value="out">ব্যয় (-)</option>
+      </select>
+      <button class="primary" type="submit">হিসাব যোগ করুন</button>
+    </form>
+
+    <div class="list" id="txList"></div>
+
+    <footer>
+      <a href="./privacy.html">Privacy Policy</a>
+    </footer>
+  </div>
+
+  <script>
+    const KEY = "amar_hisab_tx_v1";
+    let items = JSON.parse(localStorage.getItem(KEY) || "[]");
+
+    const listEl = document.getElementById("txList");
+    const inEl = document.getElementById("totalIn");
+    const outEl = document.getElementById("totalOut");
+    const balEl = document.getElementById("balance");
+
+    function render() {
+      let inc = 0, exp = 0;
+      listEl.innerHTML = "";
+
+      items.forEach((it, idx) => {
+        if (it.type === "in") inc += it.amount;
+        else exp += it.amount;
+
+        const row = document.createElement("div");
+        row.className = "item";
+        row.innerHTML = `
+          <div>
+            <strong>${it.note}</strong>
+            <small>${it.date}</small>
+          </div>
+          <div style="display:flex;align-items:center;gap:8px;">
+            <strong class="${it.type === "in" ? "in" : "out"}">
+              ${it.type === "in" ? "+" : "-"}${it.amount}
+            </strong>
+            <button class="del" onclick="removeItem(${idx})">মুছুন</button>
+          </div>
+        `;
+        listEl.appendChild(row);
+      });
+
+      inEl.textContent = inc;
+      outEl.textContent = exp;
+      balEl.textContent = inc - exp;
+      localStorage.setItem(KEY, JSON.stringify(items));
+    }
+
+    window.removeItem = function (idx) {
+      items.splice(idx, 1);
+      render();
+    };
+
+    document.getElementById("txForm").addEventListener("submit", (e) => {
+      e.preventDefault();
+      const note = document.getElementById("note").value.trim();
+      const amount = parseFloat(document.getElementById("amount").value);
+      const type = document.getElementById("type").value;
+      if (!note || isNaN(amount)) return;
+
+      items.unshift({
+        note,
+        amount,
+        type,
+        date: new Date().toLocaleDateString("bn-BD")
+      });
+      e.target.reset();
+      render();
+    });
+
+    if ("serviceWorker" in navigator) {
+      window.addEventListener("load", () => {
+        navigator.serviceWorker.register("./sw.js").catch(() => {});
+      });
+    }
+
+    render();
+  </script>
+</body>
+</html>
